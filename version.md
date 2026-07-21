@@ -33,11 +33,11 @@ Codex CLI 协议基线：`0.144.6`
 
 | 平台 | 文件 | SHA256 |
 | --- | --- | --- |
-| Windows amd64 | `codex-feishu-bridge-0.4.4-windows-amd64.zip` | `97e47331dc34d22f7e8d9dbf9dea5bb04f518ab842e380dc56d11b2c59790a6e` |
-| Linux amd64 | `codex-feishu-bridge-0.4.4-linux-amd64.tar.gz` | `e7078e88113b72d40b0354c9fbb01e6a2ea0337c5523f400521e95dbc2634c90` |
-| Linux arm64 | `codex-feishu-bridge-0.4.4-linux-arm64.tar.gz` | `c09cc00f390a53195a59e2fee7ff839ec658a1567fa3168aedbf25b09aaedeb9` |
-| macOS Intel | `codex-feishu-bridge-0.4.4-darwin-amd64.tar.gz` | `d88320b49be14b2e416da518ca31969282a75bec576e41d767ce64d7888ac566` |
-| macOS Apple Silicon | `codex-feishu-bridge-0.4.4-darwin-arm64.tar.gz` | `669ed23769dfc481e8b09a2289110feb0ac2cd02990a0204e2b5c5fa6770f50a` |
+| Windows amd64 | `codex-feishu-bridge-0.4.4-windows-amd64.zip` | `3534a010072320420bfb7b41ae30dbabfad9a23319fb7f5b5dd28ad8d410d4e5` |
+| Linux amd64 | `codex-feishu-bridge-0.4.4-linux-amd64.tar.gz` | `6812a6e68f50c3230a057f972af6e61c315cc875337d370c5fbc5e25b2f6a2ff` |
+| Linux arm64 | `codex-feishu-bridge-0.4.4-linux-arm64.tar.gz` | `2e6bab1623938045054480b695b24e94c74c7ea287adaf006780ccfb0fc71e6b` |
+| macOS Intel | `codex-feishu-bridge-0.4.4-darwin-amd64.tar.gz` | `9a072d1b9b0b1006e1bfe960675c31dd90eea59f2fac30e8f0ddbf6e357d16d0` |
+| macOS Apple Silicon | `codex-feishu-bridge-0.4.4-darwin-arm64.tar.gz` | `7d7d9803d7c1b7c8bf157307f802d11eab6486a40d428aa6e98db77a856f908c` |
 
 ## 0.4.3
 

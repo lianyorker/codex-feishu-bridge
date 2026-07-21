@@ -238,8 +238,8 @@ $env:GOCACHE = Join-Path (Get-Location) '.tmp\go-build'
 
 ## 文档
 
-- [版本记录](version.md)
-- [部署提示词](部署提示词.md)
+- [版本记录](https://github.com/lianyorker/codex-feishu-bridge/blob/main/version.md)
+- [部署提示词](https://github.com/lianyorker/codex-feishu-bridge/blob/main/部署提示词.md)
 - [完整使用教程](docs/使用教程.md)
 - [Windows 使用教程](docs/使用教程（Windows）.md)
 - [Linux 使用教程](docs/使用教程（Linux）.md)
