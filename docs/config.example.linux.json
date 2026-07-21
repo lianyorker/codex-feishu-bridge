@@ -1,0 +1,27 @@
+{
+  "default_workspace": "all-projects",
+  "workspaces": {
+    "all-projects": "/srv/codex-workspaces"
+  },
+  "allowed_open_ids": [
+    "ou_replace_with_your_open_id"
+  ],
+  "allowed_chat_ids": [],
+  "allow_group_chats": false,
+  "data_dir": "/var/lib/codex-feishu-worker/data",
+  "task_timeout": "30m",
+  "approval_timeout": "5m",
+  "max_concurrent_tasks": 2,
+  "codex": {
+    "mode": "isolated",
+    "bin": "codex",
+    "home": "/var/lib/codex-feishu-worker/codex-home",
+    "model": "",
+    "reasoning_effort": "medium",
+    "sandbox": "workspace-write",
+    "allow_full_access": false,
+    "approval_policy": "on-request",
+    "approvals_reviewer": "user",
+    "auto_approve": false
+  }
+}

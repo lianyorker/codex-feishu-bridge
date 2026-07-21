@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.cinlan.codex-feishu-gateway</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/libexec/codex-feishu-bridge/codex-feishu-gateway</string>
+        <string>-ipc</string>
+        <string>/Library/Application Support/CodexFeishuIPC/worker.sock</string>
+    </array>
+    <key>UserName</key>
+    <string>_codex_feishu_gateway</string>
+    <key>GroupName</key>
+    <string>_codex_feishu_gateway</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>HOME</key>
+        <string>/var/empty</string>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>FEISHU_APP_ID</key>
+        <string>__FEISHU_APP_ID__</string>
+        <key>FEISHU_APP_SECRET</key>
+        <string>__FEISHU_APP_SECRET__</string>
+        <key>CFB_IPC_SECRET</key>
+        <string>__CFB_IPC_SECRET__</string>
+    </dict>
+    <key>WorkingDirectory</key>
+    <string>/var/empty</string>
+    <key>ProcessType</key>
+    <string>Background</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ThrottleInterval</key>
+    <integer>5</integer>
+    <key>Umask</key>
+    <integer>63</integer>
+</dict>
+</plist>

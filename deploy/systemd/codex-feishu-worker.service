@@ -1,0 +1,39 @@
+[Unit]
+Description=Codex Feishu Worker
+Wants=network-online.target
+After=network-online.target
+Before=codex-feishu-gateway.service
+
+[Service]
+Type=simple
+User=codex-feishu-worker
+Group=codex-feishu-ipc
+SupplementaryGroups=codex-feishu-worker
+Environment=HOME=/var/lib/codex-feishu-worker
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+EnvironmentFile=/etc/codex-feishu-bridge/worker.env
+ExecStart=/usr/local/bin/codex-feishu-worker -config /etc/codex-feishu-bridge/worker.json -ipc /run/codex-feishu-bridge/worker.sock
+StateDirectory=codex-feishu-worker
+StateDirectoryMode=0700
+RuntimeDirectory=codex-feishu-bridge
+RuntimeDirectoryMode=0750
+WorkingDirectory=/var/lib/codex-feishu-worker
+UMask=0077
+Restart=on-failure
+RestartSec=5s
+TimeoutStopSec=15s
+KillMode=control-group
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/codex-feishu-worker /srv/codex-workspaces /run/codex-feishu-bridge
+InaccessiblePaths=/etc/codex-feishu-bridge/gateway.env
+ProtectControlGroups=true
+ProtectKernelModules=true
+ProtectKernelTunables=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

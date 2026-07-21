@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.cinlan.codex-feishu-worker</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/libexec/codex-feishu-bridge/codex-feishu-worker</string>
+        <string>-config</string>
+        <string>/Library/Application Support/CodexFeishuBridge/worker.json</string>
+        <string>-ipc</string>
+        <string>/Library/Application Support/CodexFeishuIPC/worker.sock</string>
+    </array>
+    <key>UserName</key>
+    <string>_codex_feishu_worker</string>
+    <key>GroupName</key>
+    <string>_codex_feishu_worker</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>HOME</key>
+        <string>/Library/Application Support/CodexFeishuWorker</string>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>CFB_IPC_SECRET</key>
+        <string>__CFB_IPC_SECRET__</string>
+__WORKER_EXTRA_ENVIRONMENT__
+    </dict>
+    <key>WorkingDirectory</key>
+    <string>/Library/Application Support/CodexFeishuWorker</string>
+    <key>ProcessType</key>
+    <string>Background</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ThrottleInterval</key>
+    <integer>5</integer>
+    <key>Umask</key>
+    <integer>63</integer>
+</dict>
+</plist>

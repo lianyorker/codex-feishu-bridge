@@ -1,0 +1,31 @@
+[Unit]
+Description=Codex Feishu Gateway
+Requires=codex-feishu-worker.service
+After=network-online.target codex-feishu-worker.service
+
+[Service]
+Type=simple
+User=codex-feishu-gateway
+Group=codex-feishu-ipc
+Environment=HOME=/nonexistent
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+EnvironmentFile=/etc/codex-feishu-bridge/gateway.env
+ExecStart=/usr/local/bin/codex-feishu-gateway -ipc /run/codex-feishu-bridge/worker.sock
+UMask=0077
+Restart=on-failure
+RestartSec=5s
+TimeoutStopSec=15s
+KillMode=control-group
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+InaccessiblePaths=/srv/codex-workspaces /var/lib/codex-feishu-worker /etc/codex-feishu-bridge/worker.json /etc/codex-feishu-bridge/worker.env
+ProtectControlGroups=true
+ProtectKernelModules=true
+ProtectKernelTunables=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target
